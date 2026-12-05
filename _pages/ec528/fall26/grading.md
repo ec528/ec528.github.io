@@ -52,9 +52,21 @@ This component covers the three milestone demos only. The final presentation is 
 
 This component replaces the peer-evaluation multiplier used in previous semesters. It is split evenly:
 
-* **5%: Peer evaluation.** Before the final project evaluation, each student anonymously rates **every teammate on a scale of 1 to 10**, where 10 means that teammate fully carried their share of the work and 1 means they contributed essentially nothing.
+* **5%: Peer evaluation.** Before the final project evaluation, each student anonymously rates **every teammate (not yourself) on a scale of 1 to 10**:
+
+  | Score | Meaning |
+  | --- | --- |
+  | 10 | Did clearly more than their share and carried the team |
+  | 9 | Did somewhat more than their share |
+  | **8** | **Did their full share** |
+  | 6-7 | Did noticeably less than their share |
+  | 4-5 | Did only a small part of their share |
+  | 1-3 | Contributed essentially nothing |
+
+  * **You may give a 9 or 10 to at most one teammate.** This holds for every team size. If you give a 9 or 10 to more than one teammate, all of your 9s and 10s are counted as 8.
   * Your peer score is the **average of the scores your teammates give you**.
-  * Your peer points = 5 × min(your average, 9) ÷ 9. An average of **9 or above earns the full 5 points**, so pulling your weight is enough — only genuine under-contribution costs points.
+  * Your peer points = 5 × min(your average, 9) ÷ 9. An average of **9 or above earns the full 5 points**; for example, an average of 8 earns 4.44 points.
+  * If you do not submit your ratings, they are left out. Your own peer score is still the average of what your teammates give you.
   * Ratings are anonymous. Your teammates never see who gave which score.
 * **5%: Mentor evaluation.** Your mentor rates each team member on engagement, technical contribution, and reliability.
 
