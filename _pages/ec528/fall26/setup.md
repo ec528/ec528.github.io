@@ -148,7 +148,9 @@ By the deadline, the submission branch must contain your **slides** and **all of
 | Demo 1 | Design proposal |
 | Demo 2 | Design document, demo video |
 | Demo 3 | Design document, demo video |
-| Final presentation | Artifact documentation, recorded video presentation |
+| Final presentation | Artifact documentation, a link to the recorded video presentation |
+
+**Final video: submit a link, not the file.** A 20-minute video is usually larger than GitHub's 100 MB file limit, so do not commit the video itself. Upload it to BU OneDrive, Google Drive, or YouTube (unlisted), and put the link in a file named `slides/final-video.md` in the `final-demo` branch. Make sure the link opens for anyone at BU without asking for access, and do not replace the video after the deadline.
 
 Every team member is responsible for making sure their own work is pushed and merged into the submission branch. Your commit history is also one of the inputs to the *Individual contribution* score, so commit as you work rather than having one person push everything at the end.
 

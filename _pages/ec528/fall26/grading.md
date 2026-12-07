@@ -132,7 +132,7 @@ The instructor decides with your mentor. This is a judgment about your project's
 
 #### Final presentation — 30%
 
-Each team splits its members into two groups: the **live group** gives a 20-minute talk in class, and the **video group** records a 20-minute video presentation. This score is **individual** — you are graded on the part you personally delivered.
+Each team splits its members into two groups: the **live group** gives a 20-minute talk in class, and the **video group** records a 20-minute video presentation and submits it as a link (see [what the branch must contain]({{ '/ec528/fall26/setup/' | relative_url }}#what-the-branch-must-contain)). This score is **individual** — you are graded on the part you personally delivered.
 
 The video is held to a **higher standard** than the live talk, because unlike a live talk it can be re-recorded and edited:
 
